@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base theme for the app -->
+    <style name="Theme.Hard75ChallengeTracker" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+
+    <!-- Splash screen theme with SplashScreen API support -->
+    <style name="Theme.Hard75ChallengeTracker.Splash" parent="Theme.Hard75ChallengeTracker">
+        <item name="android:windowSplashScreenBackground">@android:color/black</item>
+    </style>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hard 75</string>
+    
+    <!-- Task names -->
+    <string name="task_diet">Follow Diet</string>
+    <string name="task_workout1">Workout #1 (45 min)</string>
+    <string name="task_workout2">Workout #2 - Outdoor (45 min)</string>
+    <string name="task_water">Drink 1 Gallon Water</string>
+    <string name="task_reading">Read 10 Pages</string>
+    <string name="task_photo">Take Progress Photo</string>
+    <string name="task_no_alcohol">No Alcohol or Cheat Meals</string>
+    
+    <!-- Buttons -->
+    <string name="btn_start_challenge">START CHALLENGE</string>
+    <string name="btn_complete_day">COMPLETE DAY</string>
+    <string name="btn_restart">RESTART FROM DAY 1</string>
+    <string name="btn_continue">CONTINUE</string>
+    
+    <!-- Messages -->
+    <string name="msg_day_complete">Day Complete!</string>
+    <string name="msg_challenge_failed">Challenge Failed</string>
+    <string name="msg_challenge_complete">Challenge Complete!</string>
+    
+    <!-- Notifications -->
+    <string name="notification_morning_title">🔥 HARD 75 - New Day!</string>
+    <string name="notification_morning_message">Rise and grind! Time to crush your daily tasks.</string>
+    <string name="notification_evening_title">⏰ HARD 75 - Check Your Tasks</string>
+    <string name="notification_evening_message">Day\'s almost over. Have you completed all tasks?</string>
+</resources>

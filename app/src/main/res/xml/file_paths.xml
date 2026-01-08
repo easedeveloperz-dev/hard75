@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- External files directory for progress photos -->
+    <external-files-path
+        name="progress_photos"
+        path="Pictures/progress_photos/" />
+    
+    <!-- Cache directory for temporary files -->
+    <cache-path
+        name="cache"
+        path="." />
+</paths>
+

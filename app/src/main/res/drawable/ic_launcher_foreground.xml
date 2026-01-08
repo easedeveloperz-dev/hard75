@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer progress ring - dark track -->
+    <path
+        android:fillColor="#2A2A2A"
+        android:pathData="M54,54m-42,0a42,42 0 1,1 84,0a42,42 0 1,1 -84,0"/>
+    
+    <!-- Inner circle cutout -->
+    <path
+        android:fillColor="#121212"
+        android:pathData="M54,54m-36,0a36,36 0 1,1 72,0a36,36 0 1,1 -72,0"/>
+
+    <!-- Progress arc - orange (270 degrees / 75%) -->
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="
+            M54,12
+            A42,42 0 1 1 12,54
+            L18,54
+            A36,36 0 1 0 54,18
+            Z"/>
+
+    <!-- Italic 7 - top horizontal bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,38 L48,38 L48,46 L22,46 Z"/>
+    
+    <!-- Italic 7 - diagonal stem -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,46 L48,46 L32,72 L22,72 Z"/>
+
+    <!-- Bold 5 - top bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,38 L82,38 L82,46 L54,46 Z"/>
+    
+    <!-- Bold 5 - left stem -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,46 L62,46 L62,54 L54,54 Z"/>
+    
+    <!-- Bold 5 - middle bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,50 L76,50 L82,50 L82,58 L54,58 Z"/>
+    
+    <!-- Bold 5 - right stem -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M74,58 L82,58 L82,72 L74,72 Z"/>
+    
+    <!-- Bold 5 - bottom bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,64 L74,64 L74,72 L54,72 Z"/>
+
+</vector>
